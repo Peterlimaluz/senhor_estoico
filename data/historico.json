@@ -191,6 +191,27 @@
         "pixabay_126614"
       ],
       "atualizado_em": "2026-12-18T08:58:36.479940"
+    },
+    "shorts_20261218_100607": {
+      "formato": "shorts",
+      "titulo": "O Poder Silencioso Que Sêneca Usava Para Vencer a Ansiedade",
+      "status": "postado",
+      "youtube_id": "-LbE183-zow",
+      "url_youtube": "https://youtu.be/-LbE183-zow",
+      "clipes_ids": [
+        "pixabay_107682",
+        "pixabay_239779",
+        "pixabay_93611",
+        "pixabay_130986",
+        "pixabay_167817",
+        "pixabay_177081",
+        "pixabay_298105",
+        "pixabay_146761",
+        "pixabay_130985",
+        "pixabay_31556",
+        "pixabay_88940"
+      ],
+      "atualizado_em": "2026-12-18T10:07:05.382824"
     }
   },
   "clipes_usados": {
@@ -977,6 +998,83 @@
       "query": "mountain fog sunrise dramatic",
       "pagina_origem": "https://pixabay.com/videos/id-126614/",
       "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_107682": {
+      "fonte": "pixabay",
+      "id": "107682",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-107682/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_239779": {
+      "fonte": "pixabay",
+      "id": "239779",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-239779/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_93611": {
+      "fonte": "pixabay",
+      "id": "93611",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-93611/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_130986": {
+      "fonte": "pixabay",
+      "id": "130986",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-130986/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_167817": {
+      "fonte": "pixabay",
+      "id": "167817",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-167817/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_177081": {
+      "fonte": "pixabay",
+      "id": "177081",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-177081/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_298105": {
+      "fonte": "pixabay",
+      "id": "298105",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-298105/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_146761": {
+      "fonte": "pixabay",
+      "id": "146761",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-146761/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_130985": {
+      "fonte": "pixabay",
+      "id": "130985",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-130985/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_31556": {
+      "fonte": "pixabay",
+      "id": "31556",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-31556/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_88940": {
+      "fonte": "pixabay",
+      "id": "88940",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-88940/",
+      "usado_em": "2026-12-18T10:07:05.380366"
     }
   },
   "roteiros_usados": [
