@@ -1,18 +1,18 @@
 {
   "canal": {
     "nome": "Senhor Estoico",
-    "nicho": "estoicismo_disciplina_masculina_autocontrole_foco_e_mentalidade_de_marco_aurelio_seneca_e_epicteto",
+    "nicho": "estoicismo_pratico_disciplina_masculina_autocontrole_e_filosofia_de_marco_aurelio_seneca_e_epicteto",
     "categoria_youtube": "27",
     "idioma": "pt-BR",
     "privacidade_padrao": "public"
   },
   "limites": {
     "max_longos_dia": 1,
-    "max_shorts_dia": 2,
-    "max_uploads_por_execucao": 1
+    "max_shorts_dia": 2
   },
   "captura": {
     "fontes": [
+      "pexels",
       "pixabay"
     ],
     "queries_longo": [
@@ -23,9 +23,7 @@
       "chess pieces dark shadow",
       "man training gym dark",
       "rain city street night",
-      "library old books dark",
-      "watch luxury dark macro",
-      "stormy ocean waves dark"
+      "library old books dark"
     ],
     "queries_short": [
       "marble statue shadow",
@@ -35,7 +33,30 @@
       "rain window night dark",
       "ancient stone architecture",
       "man running morning fog",
-      "fireplace flames dark"
+      "watch luxury dark macro"
+    ],
+    "tags_obrigatorias": [
+      "statue",
+      "marble",
+      "chess",
+      "mountain",
+      "man",
+      "suit",
+      "city",
+      "night",
+      "rain",
+      "book",
+      "library",
+      "gym",
+      "architecture",
+      "watch",
+      "fog"
+    ],
+    "tags_bloqueadas_extras": [
+      "party",
+      "beach",
+      "comedy",
+      "dance"
     ],
     "duracao_min_clipe_seg": 5,
     "largura_min_px": 720
@@ -62,35 +83,53 @@
   "legendas": {
     "ativar": true,
     "fonte": "DejaVu Sans",
-    "tamanho_short": 62,
-    "tamanho_longo": 48,
-    "max_palavras_short": 4,
+    "tamanho_short": 84,
+    "tamanho_longo": 56,
+    "max_palavras_short": 3,
     "max_palavras_longo": 6,
     "caixa_alta_short": true,
+    "karaoke_short": true,
     "cor_primaria": "&H00FFFFFF",
+    "cor_destaque": "&H0037AFD4",
     "cor_contorno": "&H00000000",
-    "margem_inferior_short": 280,
-    "margem_inferior_longo": 70
+    "margem_inferior_short": 620,
+    "margem_inferior_longo": 90
+  },
+  "thumbnail": {
+    "cor_destaque": "#D4AF37",
+    "selo": "SENHOR ESTOICO"
+  },
+  "roteiro": {
+    "diretrizes": "Escreva reflexões práticas, firmes e elegantes de filosofia estoica aplicada à vida moderna masculina (disciplina, domínio emocional, foco, trabalho silencioso, caráter, lidar com provocações e ansiedade). SEMPRE ancore em um princípio ou autor real do estoicismo (Marco Aurélio em Meditações, Sêneca em Cartas a Lucílio, ou Epicteto). Tom sóbrio, maduro e respeitoso — nunca agressivo ou coach caricato.",
+    "exemplos_titulo": [
+      "A Regra de Marco Aurélio Para Não Perder a Calma Com Provocações",
+      "Sêneca Explicou Há 2 Mil Anos Por Que Sua Mente Nunca Descansa",
+      "3 Hábitos Matinais Que Separam o Homem Disciplinado do Impulsivo"
+    ],
+    "palavras_evitar_titulo": [
+      "oculto",
+      "oculta",
+      "secreto",
+      "secreta",
+      "misterioso",
+      "alfa"
+    ]
   },
   "metadados": {
-    "titulo_padrao_longo": "A Disciplina Silenciosa Que Transforma Um Homem Comum em Inabalável",
-    "titulo_padrao_short": "A Lição de Marco Aurélio Que Todo Homem Precisa Ouvir Hoje",
-    "descricao_rodape": "Inscreva-se no Senhor Estoico para lições diárias de estoicismo prático, disciplina silenciosa, autocontrole e fortalecimento da mente masculina.",
-    "tags_base": [
-      "estoicismo",
-      "disciplina masculina",
-      "marco aurélio",
-      "sêneca",
-      "autocontrole",
-      "mentalidade masculina",
-      "desenvolvimento pessoal",
-      "senhor estoico"
-    ],
+    "descricao_rodape": "Inscreva-se no Senhor Estoico para lições diárias de estoicismo prático, disciplina masculina, autocontrole e clareza mental.",
     "hashtags_shorts": [
       "#Shorts",
       "#estoicismo",
       "#disciplina",
       "#mentalidade"
+    ],
+    "tags_base": [
+      "senhor estoico",
+      "estoicismo",
+      "marco aurelio",
+      "seneca",
+      "disciplina masculina",
+      "autocontrole"
     ]
   }
 }
