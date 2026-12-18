@@ -212,6 +212,25 @@
         "pixabay_88940"
       ],
       "atualizado_em": "2026-12-18T10:07:05.382824"
+    },
+    "shorts_20261218_150621": {
+      "formato": "shorts",
+      "titulo": "Como Marco Aurélio Lidava Com Pessoas Difíceis",
+      "status": "postado",
+      "youtube_id": "owJ1sd_1GvM",
+      "url_youtube": "https://youtu.be/owJ1sd_1GvM",
+      "clipes_ids": [
+        "pixabay_174324",
+        "pixabay_205422",
+        "pixabay_7127",
+        "pixabay_190639",
+        "pixabay_280486",
+        "pixabay_263333",
+        "pixabay_210305",
+        "pixabay_89745",
+        "pixabay_111508"
+      ],
+      "atualizado_em": "2026-12-18T15:07:22.026423"
     }
   },
   "clipes_usados": {
@@ -1075,6 +1094,69 @@
       "query": "mountain mist sunrise",
       "pagina_origem": "https://pixabay.com/videos/id-88940/",
       "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_174324": {
+      "fonte": "pixabay",
+      "id": "174324",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-174324/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_205422": {
+      "fonte": "pixabay",
+      "id": "205422",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-205422/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_7127": {
+      "fonte": "pixabay",
+      "id": "7127",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-7127/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_190639": {
+      "fonte": "pixabay",
+      "id": "190639",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-190639/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_280486": {
+      "fonte": "pixabay",
+      "id": "280486",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-280486/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_263333": {
+      "fonte": "pixabay",
+      "id": "263333",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-263333/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_210305": {
+      "fonte": "pixabay",
+      "id": "210305",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-210305/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_89745": {
+      "fonte": "pixabay",
+      "id": "89745",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-89745/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_111508": {
+      "fonte": "pixabay",
+      "id": "111508",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-111508/",
+      "usado_em": "2026-12-18T15:07:22.024916"
     }
   },
   "roteiros_usados": [
