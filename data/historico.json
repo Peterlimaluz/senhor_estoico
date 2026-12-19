@@ -271,6 +271,26 @@
         "pixabay_30155"
       ],
       "atualizado_em": "2026-12-19T10:09:37.709243"
+    },
+    "shorts_20261219_150601": {
+      "formato": "shorts",
+      "titulo": "Sêneca e o Preço Real de Quem Não Sabe Dizer Não",
+      "status": "postado",
+      "youtube_id": "RXYTD8fYPyg",
+      "url_youtube": "https://youtu.be/RXYTD8fYPyg",
+      "clipes_ids": [
+        "pixabay_29328",
+        "pixabay_39183",
+        "pixabay_3134",
+        "pixabay_61299",
+        "pixabay_46637",
+        "pixabay_35009",
+        "pixabay_19627",
+        "pixabay_23162",
+        "pixabay_44001",
+        "pixabay_215094"
+      ],
+      "atualizado_em": "2026-12-19T15:06:41.647383"
     }
   },
   "clipes_usados": {
@@ -1407,6 +1427,76 @@
       "query": "chess pieces dark shadow dramatic",
       "pagina_origem": "https://pixabay.com/videos/id-30155/",
       "usado_em": "2026-12-19T10:09:37.707652"
+    },
+    "pixabay_29328": {
+      "fonte": "pixabay",
+      "id": "29328",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-29328/",
+      "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_39183": {
+      "fonte": "pixabay",
+      "id": "39183",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-39183/",
+      "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_3134": {
+      "fonte": "pixabay",
+      "id": "3134",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-3134/",
+      "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_61299": {
+      "fonte": "pixabay",
+      "id": "61299",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-61299/",
+      "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_46637": {
+      "fonte": "pixabay",
+      "id": "46637",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-46637/",
+      "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_35009": {
+      "fonte": "pixabay",
+      "id": "35009",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-35009/",
+      "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_19627": {
+      "fonte": "pixabay",
+      "id": "19627",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-19627/",
+      "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_23162": {
+      "fonte": "pixabay",
+      "id": "23162",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-23162/",
+      "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_44001": {
+      "fonte": "pixabay",
+      "id": "44001",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-44001/",
+      "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_215094": {
+      "fonte": "pixabay",
+      "id": "215094",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-215094/",
+      "usado_em": "2026-12-19T15:06:41.646088"
     }
   },
   "roteiros_usados": [
