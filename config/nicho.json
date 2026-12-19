@@ -16,24 +16,26 @@
       "pixabay"
     ],
     "queries_longo": [
-      "roman marble statue dark",
-      "man suit walking city night",
-      "mountain fog sunrise dramatic",
-      "ancient greek columns architecture",
-      "chess pieces dark shadow",
-      "man training gym dark",
-      "rain city street night",
-      "library old books dark"
+      "roman marble statue dark shadow",
+      "man suit walking city night rain",
+      "ancient greek columns dark dramatic",
+      "chess pieces dark shadow dramatic",
+      "man training gym dark moody",
+      "rain window night dark city",
+      "old library antique books dark",
+      "luxury mechanical watch dark macro",
+      "dark storm clouds mountains dramatic",
+      "man silhouette architecture dark"
     ],
     "queries_short": [
-      "marble statue shadow",
+      "marble statue dark shadow",
       "man silhouette city night",
-      "chess dark light",
-      "mountain mist sunrise",
+      "chess pieces dark dramatic",
       "rain window night dark",
-      "ancient stone architecture",
-      "man running morning fog",
-      "watch luxury dark macro"
+      "ancient stone architecture dark",
+      "man gym workout dark",
+      "watch luxury dark macro",
+      "old books candle dark"
     ],
     "tags_obrigatorias": [
       "statue",
@@ -50,13 +52,20 @@
       "gym",
       "architecture",
       "watch",
-      "fog"
+      "shadow",
+      "dark"
     ],
     "tags_bloqueadas_extras": [
       "party",
       "beach",
       "comedy",
-      "dance"
+      "dance",
+      "tropical",
+      "resort",
+      "summer",
+      "vacation",
+      "smiling woman",
+      "couple"
     ],
     "duracao_min_clipe_seg": 5,
     "largura_min_px": 720
@@ -67,13 +76,13 @@
     "qtd_clipes_longo": 20,
     "duracao_corte_short_seg": 3.5,
     "qtd_clipes_short": 9,
-    "filtro_cor": "eq=contrast=1.18:brightness=-0.03:saturation=0.92",
+    "filtro_cor": "eq=contrast=1.22:brightness=-0.05:saturation=0.82",
     "aplicar_vinheta": true,
-    "fator_velocidade": 1.02,
+    "fator_velocidade": 1,
     "marca_dagua": "assets/logo.png",
     "pasta_musicas": "assets/musicas",
-    "volume_musica_com_voz": 0.14,
-    "volume_musica_sem_voz": 0.45
+    "volume_musica_com_voz": 0.11,
+    "volume_musica_sem_voz": 0.42
   },
   "narracao": {
     "ativar_edge_tts": true,
@@ -100,18 +109,23 @@
     "selo": "SENHOR ESTOICO"
   },
   "roteiro": {
-    "diretrizes": "Escreva reflexões práticas, firmes e elegantes de filosofia estoica aplicada à vida moderna masculina (disciplina, domínio emocional, foco, trabalho silencioso, caráter, lidar com provocações e ansiedade). SEMPRE ancore em um princípio ou autor real do estoicismo (Marco Aurélio em Meditações, Sêneca em Cartas a Lucílio, ou Epicteto). Tom sóbrio, maduro e respeitoso — nunca agressivo ou coach caricato.",
+    "diretrizes": "Escreva reflexões práticas, firmes e elegantes de filosofia estoica aplicada à vida moderna masculina. Alterne os temas entre 6 pilares sem repetir o mesmo assunto seguido: (1) disciplina e rotina diária, (2) controle da raiva e provocações, (3) foco e trabalho silencioso, (4) solidão produtiva e independência emocional, (5) ansiedade e domínio da mente, (6) caráter, postura e escolhas difíceis. SEMPRE ancore em um princípio ou autor real (Marco Aurélio em Meditações, Sêneca em Cartas a Lucílio, ou Epicteto). Use tom sóbrio, grave e maduro — nunca agressivo ou coach caricato. No fechamento, inclua uma frase curta de engajamento natural (ex: 'Salve este vídeo para lembrar quando for testado' ou 'Comente qual dessas lições você mais precisa hoje').",
     "exemplos_titulo": [
       "A Regra de Marco Aurélio Para Não Perder a Calma Com Provocações",
       "Sêneca Explicou Há 2 Mil Anos Por Que Sua Mente Nunca Descansa",
-      "3 Hábitos Matinais Que Separam o Homem Disciplinado do Impulsivo"
+      "3 Hábitos Matinais Que Separam o Homem Disciplinado do Impulsivo",
+      "Epicteto: O Erro Que Faz Homens Inteligentes Aceitarem Pouco",
+      "Por Que Você Precisa Aprender a Ficar Sozinho Antes de Crescer"
     ],
     "palavras_evitar_titulo": [
       "oculto",
       "oculta",
       "secreto",
       "secreta",
+      "segredo",
       "misterioso",
+      "silencioso",
+      "silenciosa",
       "alfa"
     ]
   },
@@ -128,6 +142,7 @@
       "estoicismo",
       "marco aurelio",
       "seneca",
+      "epicteto",
       "disciplina masculina",
       "autocontrole"
     ]
