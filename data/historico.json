@@ -146,6 +146,91 @@
         "pixabay_13100"
       ],
       "atualizado_em": "2026-12-15T17:31:13.997924"
+    },
+    "longo_20261218_085317": {
+      "formato": "longo",
+      "titulo": "O Silêncio Que Derrota Qualquer Provocação",
+      "status": "postado",
+      "youtube_id": "aWBOYc_ZsCY",
+      "url_youtube": "https://youtu.be/aWBOYc_ZsCY",
+      "clipes_ids": [
+        "pixabay_172470",
+        "pixabay_1044",
+        "pixabay_14385",
+        "pixabay_172469",
+        "pixabay_257593",
+        "pixabay_278750",
+        "pixabay_102755",
+        "pixabay_88492",
+        "pixabay_28201",
+        "pixabay_20273",
+        "pixabay_10339",
+        "pixabay_30124",
+        "pixabay_109850",
+        "pixabay_7711",
+        "pixabay_6457",
+        "pixabay_86625",
+        "pixabay_92355",
+        "pixabay_216777",
+        "pixabay_53359",
+        "pixabay_190483",
+        "pixabay_125627",
+        "pixabay_234767",
+        "pixabay_277364",
+        "pixabay_172471",
+        "pixabay_28860",
+        "pixabay_20773",
+        "pixabay_53902",
+        "pixabay_4520",
+        "pixabay_63970",
+        "pixabay_296296",
+        "pixabay_170907",
+        "pixabay_149180",
+        "pixabay_78",
+        "pixabay_1643",
+        "pixabay_126614"
+      ],
+      "atualizado_em": "2026-12-18T08:58:36.479940"
+    },
+    "shorts_20261218_100607": {
+      "formato": "shorts",
+      "titulo": "O Poder Silencioso Que Sêneca Usava Para Vencer a Ansiedade",
+      "status": "postado",
+      "youtube_id": "-LbE183-zow",
+      "url_youtube": "https://youtu.be/-LbE183-zow",
+      "clipes_ids": [
+        "pixabay_107682",
+        "pixabay_239779",
+        "pixabay_93611",
+        "pixabay_130986",
+        "pixabay_167817",
+        "pixabay_177081",
+        "pixabay_298105",
+        "pixabay_146761",
+        "pixabay_130985",
+        "pixabay_31556",
+        "pixabay_88940"
+      ],
+      "atualizado_em": "2026-12-18T10:07:05.382824"
+    },
+    "shorts_20261218_150621": {
+      "formato": "shorts",
+      "titulo": "Como Marco Aurélio Lidava Com Pessoas Difíceis",
+      "status": "postado",
+      "youtube_id": "owJ1sd_1GvM",
+      "url_youtube": "https://youtu.be/owJ1sd_1GvM",
+      "clipes_ids": [
+        "pixabay_174324",
+        "pixabay_205422",
+        "pixabay_7127",
+        "pixabay_190639",
+        "pixabay_280486",
+        "pixabay_263333",
+        "pixabay_210305",
+        "pixabay_89745",
+        "pixabay_111508"
+      ],
+      "atualizado_em": "2026-12-18T15:07:22.026423"
     }
   },
   "clipes_usados": {
@@ -687,6 +772,391 @@
       "query": "gold coins macro",
       "pagina_origem": "https://pixabay.com/videos/id-13100/",
       "usado_em": "2026-12-15T17:31:13.996668"
+    },
+    "pixabay_172470": {
+      "fonte": "pixabay",
+      "id": "172470",
+      "query": "ancient greek columns architecture",
+      "pagina_origem": "https://pixabay.com/videos/id-172470/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_1044": {
+      "fonte": "pixabay",
+      "id": "1044",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-1044/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_14385": {
+      "fonte": "pixabay",
+      "id": "14385",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-14385/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_172469": {
+      "fonte": "pixabay",
+      "id": "172469",
+      "query": "ancient greek columns architecture",
+      "pagina_origem": "https://pixabay.com/videos/id-172469/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_257593": {
+      "fonte": "pixabay",
+      "id": "257593",
+      "query": "roman marble statue dark",
+      "pagina_origem": "https://pixabay.com/videos/id-257593/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_278750": {
+      "fonte": "pixabay",
+      "id": "278750",
+      "query": "roman marble statue dark",
+      "pagina_origem": "https://pixabay.com/videos/id-278750/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_102755": {
+      "fonte": "pixabay",
+      "id": "102755",
+      "query": "mountain fog sunrise dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-102755/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_88492": {
+      "fonte": "pixabay",
+      "id": "88492",
+      "query": "chess pieces dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-88492/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_28201": {
+      "fonte": "pixabay",
+      "id": "28201",
+      "query": "ancient greek columns architecture",
+      "pagina_origem": "https://pixabay.com/videos/id-28201/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_20273": {
+      "fonte": "pixabay",
+      "id": "20273",
+      "query": "chess pieces dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-20273/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_10339": {
+      "fonte": "pixabay",
+      "id": "10339",
+      "query": "roman marble statue dark",
+      "pagina_origem": "https://pixabay.com/videos/id-10339/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_30124": {
+      "fonte": "pixabay",
+      "id": "30124",
+      "query": "ancient greek columns architecture",
+      "pagina_origem": "https://pixabay.com/videos/id-30124/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_109850": {
+      "fonte": "pixabay",
+      "id": "109850",
+      "query": "mountain fog sunrise dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-109850/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_7711": {
+      "fonte": "pixabay",
+      "id": "7711",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-7711/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_6457": {
+      "fonte": "pixabay",
+      "id": "6457",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-6457/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_86625": {
+      "fonte": "pixabay",
+      "id": "86625",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-86625/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_92355": {
+      "fonte": "pixabay",
+      "id": "92355",
+      "query": "mountain fog sunrise dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-92355/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_216777": {
+      "fonte": "pixabay",
+      "id": "216777",
+      "query": "mountain fog sunrise dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-216777/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_53359": {
+      "fonte": "pixabay",
+      "id": "53359",
+      "query": "mountain fog sunrise dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-53359/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_190483": {
+      "fonte": "pixabay",
+      "id": "190483",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-190483/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_125627": {
+      "fonte": "pixabay",
+      "id": "125627",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-125627/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_234767": {
+      "fonte": "pixabay",
+      "id": "234767",
+      "query": "mountain fog sunrise dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-234767/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_277364": {
+      "fonte": "pixabay",
+      "id": "277364",
+      "query": "chess pieces dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-277364/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_172471": {
+      "fonte": "pixabay",
+      "id": "172471",
+      "query": "ancient greek columns architecture",
+      "pagina_origem": "https://pixabay.com/videos/id-172471/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_28860": {
+      "fonte": "pixabay",
+      "id": "28860",
+      "query": "roman marble statue dark",
+      "pagina_origem": "https://pixabay.com/videos/id-28860/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_20773": {
+      "fonte": "pixabay",
+      "id": "20773",
+      "query": "ancient greek columns architecture",
+      "pagina_origem": "https://pixabay.com/videos/id-20773/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_53902": {
+      "fonte": "pixabay",
+      "id": "53902",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-53902/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_4520": {
+      "fonte": "pixabay",
+      "id": "4520",
+      "query": "roman marble statue dark",
+      "pagina_origem": "https://pixabay.com/videos/id-4520/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_63970": {
+      "fonte": "pixabay",
+      "id": "63970",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-63970/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_296296": {
+      "fonte": "pixabay",
+      "id": "296296",
+      "query": "chess pieces dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-296296/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_170907": {
+      "fonte": "pixabay",
+      "id": "170907",
+      "query": "ancient greek columns architecture",
+      "pagina_origem": "https://pixabay.com/videos/id-170907/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_149180": {
+      "fonte": "pixabay",
+      "id": "149180",
+      "query": "mountain fog sunrise dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-149180/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_78": {
+      "fonte": "pixabay",
+      "id": "78",
+      "query": "roman marble statue dark",
+      "pagina_origem": "https://pixabay.com/videos/id-78/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_1643": {
+      "fonte": "pixabay",
+      "id": "1643",
+      "query": "rain city street night",
+      "pagina_origem": "https://pixabay.com/videos/id-1643/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_126614": {
+      "fonte": "pixabay",
+      "id": "126614",
+      "query": "mountain fog sunrise dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-126614/",
+      "usado_em": "2026-12-18T08:58:36.478523"
+    },
+    "pixabay_107682": {
+      "fonte": "pixabay",
+      "id": "107682",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-107682/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_239779": {
+      "fonte": "pixabay",
+      "id": "239779",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-239779/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_93611": {
+      "fonte": "pixabay",
+      "id": "93611",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-93611/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_130986": {
+      "fonte": "pixabay",
+      "id": "130986",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-130986/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_167817": {
+      "fonte": "pixabay",
+      "id": "167817",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-167817/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_177081": {
+      "fonte": "pixabay",
+      "id": "177081",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-177081/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_298105": {
+      "fonte": "pixabay",
+      "id": "298105",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-298105/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_146761": {
+      "fonte": "pixabay",
+      "id": "146761",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-146761/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_130985": {
+      "fonte": "pixabay",
+      "id": "130985",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-130985/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_31556": {
+      "fonte": "pixabay",
+      "id": "31556",
+      "query": "man running morning fog",
+      "pagina_origem": "https://pixabay.com/videos/id-31556/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_88940": {
+      "fonte": "pixabay",
+      "id": "88940",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-88940/",
+      "usado_em": "2026-12-18T10:07:05.380366"
+    },
+    "pixabay_174324": {
+      "fonte": "pixabay",
+      "id": "174324",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-174324/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_205422": {
+      "fonte": "pixabay",
+      "id": "205422",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-205422/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_7127": {
+      "fonte": "pixabay",
+      "id": "7127",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-7127/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_190639": {
+      "fonte": "pixabay",
+      "id": "190639",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-190639/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_280486": {
+      "fonte": "pixabay",
+      "id": "280486",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-280486/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_263333": {
+      "fonte": "pixabay",
+      "id": "263333",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-263333/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_210305": {
+      "fonte": "pixabay",
+      "id": "210305",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-210305/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_89745": {
+      "fonte": "pixabay",
+      "id": "89745",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-89745/",
+      "usado_em": "2026-12-18T15:07:22.024916"
+    },
+    "pixabay_111508": {
+      "fonte": "pixabay",
+      "id": "111508",
+      "query": "mountain mist sunrise",
+      "pagina_origem": "https://pixabay.com/videos/id-111508/",
+      "usado_em": "2026-12-18T15:07:22.024916"
     }
   },
   "roteiros_usados": [
