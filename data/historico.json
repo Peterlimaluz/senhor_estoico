@@ -344,6 +344,27 @@
         "pixabay_223578"
       ],
       "atualizado_em": "2026-12-20T10:08:22.930241"
+    },
+    "shorts_20261220_150602": {
+      "formato": "shorts",
+      "titulo": "A Rotina Matinal de Marco Aurélio Para Vencer a Preguiça",
+      "status": "postado",
+      "youtube_id": "FMFhoqm-3JE",
+      "url_youtube": "https://youtu.be/FMFhoqm-3JE",
+      "clipes_ids": [
+        "pixabay_95608",
+        "pixabay_204582",
+        "pixabay_320766",
+        "pixabay_218016",
+        "pixabay_88738",
+        "pixabay_95631",
+        "pixabay_4613",
+        "pixabay_212725",
+        "pixabay_39863",
+        "pixabay_12767",
+        "pixabay_283736"
+      ],
+      "atualizado_em": "2026-12-20T15:06:47.654181"
     }
   },
   "clipes_usados": {
@@ -1781,6 +1802,83 @@
       "query": "man silhouette architecture dark",
       "pagina_origem": "https://pixabay.com/videos/id-223578/",
       "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_95608": {
+      "fonte": "pixabay",
+      "id": "95608",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-95608/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_204582": {
+      "fonte": "pixabay",
+      "id": "204582",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-204582/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_320766": {
+      "fonte": "pixabay",
+      "id": "320766",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-320766/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_218016": {
+      "fonte": "pixabay",
+      "id": "218016",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-218016/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_88738": {
+      "fonte": "pixabay",
+      "id": "88738",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-88738/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_95631": {
+      "fonte": "pixabay",
+      "id": "95631",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-95631/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_4613": {
+      "fonte": "pixabay",
+      "id": "4613",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-4613/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_212725": {
+      "fonte": "pixabay",
+      "id": "212725",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-212725/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_39863": {
+      "fonte": "pixabay",
+      "id": "39863",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-39863/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_12767": {
+      "fonte": "pixabay",
+      "id": "12767",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-12767/",
+      "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_283736": {
+      "fonte": "pixabay",
+      "id": "283736",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-283736/",
+      "usado_em": "2026-12-20T15:06:47.652875"
     }
   },
   "roteiros_usados": [
