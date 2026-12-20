@@ -291,6 +291,26 @@
         "pixabay_215094"
       ],
       "atualizado_em": "2026-12-19T15:06:41.647383"
+    },
+    "shorts_20261219_220601": {
+      "formato": "shorts",
+      "titulo": "Sêneca e o Erro Diário de Quem Trabalha Sem Propósito",
+      "status": "postado",
+      "youtube_id": "FLihYPwszaE",
+      "url_youtube": "https://youtu.be/FLihYPwszaE",
+      "clipes_ids": [
+        "pixabay_12659",
+        "pixabay_32248",
+        "pixabay_33239",
+        "pixabay_43238",
+        "pixabay_33241",
+        "pixabay_51749",
+        "pixabay_135958",
+        "pixabay_19621",
+        "pixabay_35423",
+        "pixabay_172472"
+      ],
+      "atualizado_em": "2026-12-19T22:07:08.751294"
     }
   },
   "clipes_usados": {
@@ -1497,6 +1517,76 @@
       "query": "man silhouette city night",
       "pagina_origem": "https://pixabay.com/videos/id-215094/",
       "usado_em": "2026-12-19T15:06:41.646088"
+    },
+    "pixabay_12659": {
+      "fonte": "pixabay",
+      "id": "12659",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-12659/",
+      "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_32248": {
+      "fonte": "pixabay",
+      "id": "32248",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-32248/",
+      "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_33239": {
+      "fonte": "pixabay",
+      "id": "33239",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-33239/",
+      "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_43238": {
+      "fonte": "pixabay",
+      "id": "43238",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-43238/",
+      "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_33241": {
+      "fonte": "pixabay",
+      "id": "33241",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-33241/",
+      "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_51749": {
+      "fonte": "pixabay",
+      "id": "51749",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-51749/",
+      "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_135958": {
+      "fonte": "pixabay",
+      "id": "135958",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-135958/",
+      "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_19621": {
+      "fonte": "pixabay",
+      "id": "19621",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-19621/",
+      "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_35423": {
+      "fonte": "pixabay",
+      "id": "35423",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-35423/",
+      "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_172472": {
+      "fonte": "pixabay",
+      "id": "172472",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-172472/",
+      "usado_em": "2026-12-19T22:07:08.749186"
     }
   },
   "roteiros_usados": [
