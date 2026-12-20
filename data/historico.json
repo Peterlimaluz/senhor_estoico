@@ -311,6 +311,39 @@
         "pixabay_172472"
       ],
       "atualizado_em": "2026-12-19T22:07:08.751294"
+    },
+    "longo_20261220_100635": {
+      "formato": "longo",
+      "titulo": "Epicteto e a Arte de Proteger Seu Tempo Contra Intrusos",
+      "status": "postado",
+      "youtube_id": "zpmpWLpURzw",
+      "url_youtube": "https://youtu.be/zpmpWLpURzw",
+      "clipes_ids": [
+        "pixabay_199623",
+        "pixabay_33565",
+        "pixabay_83537",
+        "pixabay_79395",
+        "pixabay_123258",
+        "pixabay_214756",
+        "pixabay_234774",
+        "pixabay_199127",
+        "pixabay_39778",
+        "pixabay_246922",
+        "pixabay_37997",
+        "pixabay_136779",
+        "pixabay_215409",
+        "pixabay_230349",
+        "pixabay_61290",
+        "pixabay_41087",
+        "pixabay_218954",
+        "pixabay_149452",
+        "pixabay_146743",
+        "pixabay_30096",
+        "pixabay_53358",
+        "pixabay_160973",
+        "pixabay_223578"
+      ],
+      "atualizado_em": "2026-12-20T10:08:22.930241"
     }
   },
   "clipes_usados": {
@@ -1587,6 +1620,167 @@
       "query": "ancient stone architecture dark",
       "pagina_origem": "https://pixabay.com/videos/id-172472/",
       "usado_em": "2026-12-19T22:07:08.749186"
+    },
+    "pixabay_199623": {
+      "fonte": "pixabay",
+      "id": "199623",
+      "query": "man silhouette architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-199623/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_33565": {
+      "fonte": "pixabay",
+      "id": "33565",
+      "query": "roman marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-33565/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_83537": {
+      "fonte": "pixabay",
+      "id": "83537",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-83537/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_79395": {
+      "fonte": "pixabay",
+      "id": "79395",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-79395/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_123258": {
+      "fonte": "pixabay",
+      "id": "123258",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-123258/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_214756": {
+      "fonte": "pixabay",
+      "id": "214756",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-214756/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_234774": {
+      "fonte": "pixabay",
+      "id": "234774",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-234774/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_199127": {
+      "fonte": "pixabay",
+      "id": "199127",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-199127/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_39778": {
+      "fonte": "pixabay",
+      "id": "39778",
+      "query": "roman marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-39778/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_246922": {
+      "fonte": "pixabay",
+      "id": "246922",
+      "query": "roman marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-246922/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_37997": {
+      "fonte": "pixabay",
+      "id": "37997",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-37997/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_136779": {
+      "fonte": "pixabay",
+      "id": "136779",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-136779/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_215409": {
+      "fonte": "pixabay",
+      "id": "215409",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-215409/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_230349": {
+      "fonte": "pixabay",
+      "id": "230349",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-230349/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_61290": {
+      "fonte": "pixabay",
+      "id": "61290",
+      "query": "man silhouette architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-61290/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_41087": {
+      "fonte": "pixabay",
+      "id": "41087",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-41087/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_218954": {
+      "fonte": "pixabay",
+      "id": "218954",
+      "query": "man silhouette architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-218954/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_149452": {
+      "fonte": "pixabay",
+      "id": "149452",
+      "query": "man silhouette architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-149452/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_146743": {
+      "fonte": "pixabay",
+      "id": "146743",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-146743/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_30096": {
+      "fonte": "pixabay",
+      "id": "30096",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-30096/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_53358": {
+      "fonte": "pixabay",
+      "id": "53358",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-53358/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_160973": {
+      "fonte": "pixabay",
+      "id": "160973",
+      "query": "man silhouette architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-160973/",
+      "usado_em": "2026-12-20T10:08:22.928872"
+    },
+    "pixabay_223578": {
+      "fonte": "pixabay",
+      "id": "223578",
+      "query": "man silhouette architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-223578/",
+      "usado_em": "2026-12-20T10:08:22.928872"
     }
   },
   "roteiros_usados": [
