@@ -365,6 +365,26 @@
         "pixabay_283736"
       ],
       "atualizado_em": "2026-12-20T15:06:47.654181"
+    },
+    "shorts_20261220_220605": {
+      "formato": "shorts",
+      "titulo": "O Preço Que Você Paga Por Tentar Agradar Todo Mundo",
+      "status": "postado",
+      "youtube_id": "upHzTlTbdnY",
+      "url_youtube": "https://youtu.be/upHzTlTbdnY",
+      "clipes_ids": [
+        "pixabay_266428",
+        "pixabay_244970",
+        "pixabay_213398",
+        "pixabay_9451",
+        "pixabay_159306",
+        "pixabay_21472",
+        "pixabay_88491",
+        "pixabay_2336",
+        "pixabay_130439",
+        "pixabay_130293"
+      ],
+      "atualizado_em": "2026-12-20T22:06:58.502003"
     }
   },
   "clipes_usados": {
@@ -1879,6 +1899,76 @@
       "query": "chess pieces dark dramatic",
       "pagina_origem": "https://pixabay.com/videos/id-283736/",
       "usado_em": "2026-12-20T15:06:47.652875"
+    },
+    "pixabay_266428": {
+      "fonte": "pixabay",
+      "id": "266428",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-266428/",
+      "usado_em": "2026-12-20T22:06:58.500163"
+    },
+    "pixabay_244970": {
+      "fonte": "pixabay",
+      "id": "244970",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-244970/",
+      "usado_em": "2026-12-20T22:06:58.500163"
+    },
+    "pixabay_213398": {
+      "fonte": "pixabay",
+      "id": "213398",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-213398/",
+      "usado_em": "2026-12-20T22:06:58.500163"
+    },
+    "pixabay_9451": {
+      "fonte": "pixabay",
+      "id": "9451",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-9451/",
+      "usado_em": "2026-12-20T22:06:58.500163"
+    },
+    "pixabay_159306": {
+      "fonte": "pixabay",
+      "id": "159306",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-159306/",
+      "usado_em": "2026-12-20T22:06:58.500163"
+    },
+    "pixabay_21472": {
+      "fonte": "pixabay",
+      "id": "21472",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-21472/",
+      "usado_em": "2026-12-20T22:06:58.500163"
+    },
+    "pixabay_88491": {
+      "fonte": "pixabay",
+      "id": "88491",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-88491/",
+      "usado_em": "2026-12-20T22:06:58.500163"
+    },
+    "pixabay_2336": {
+      "fonte": "pixabay",
+      "id": "2336",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-2336/",
+      "usado_em": "2026-12-20T22:06:58.500163"
+    },
+    "pixabay_130439": {
+      "fonte": "pixabay",
+      "id": "130439",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-130439/",
+      "usado_em": "2026-12-20T22:06:58.500163"
+    },
+    "pixabay_130293": {
+      "fonte": "pixabay",
+      "id": "130293",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-130293/",
+      "usado_em": "2026-12-20T22:06:58.500163"
     }
   },
   "roteiros_usados": [
