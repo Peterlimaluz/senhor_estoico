@@ -425,6 +425,26 @@
         "pixabay_90453"
       ],
       "atualizado_em": "2026-12-21T10:09:57.603461"
+    },
+    "shorts_20261221_150627": {
+      "formato": "shorts",
+      "titulo": "O Preço Que Marco Aurélio Pagava Pela Própria Distração",
+      "status": "postado",
+      "youtube_id": "eiK0gu4siHc",
+      "url_youtube": "https://youtu.be/eiK0gu4siHc",
+      "clipes_ids": [
+        "pixabay_210283",
+        "pixabay_192011",
+        "pixabay_2876",
+        "pixabay_144042",
+        "pixabay_21985",
+        "pixabay_143178",
+        "pixabay_21492",
+        "pixabay_252256",
+        "pixabay_2337",
+        "pixabay_127761"
+      ],
+      "atualizado_em": "2026-12-21T15:07:22.710114"
     }
   },
   "clipes_usados": {
@@ -2219,6 +2239,76 @@
       "query": "chess pieces dark shadow dramatic",
       "pagina_origem": "https://pixabay.com/videos/id-90453/",
       "usado_em": "2026-12-21T10:09:57.601276"
+    },
+    "pixabay_210283": {
+      "fonte": "pixabay",
+      "id": "210283",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-210283/",
+      "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_192011": {
+      "fonte": "pixabay",
+      "id": "192011",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-192011/",
+      "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_2876": {
+      "fonte": "pixabay",
+      "id": "2876",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-2876/",
+      "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_144042": {
+      "fonte": "pixabay",
+      "id": "144042",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-144042/",
+      "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_21985": {
+      "fonte": "pixabay",
+      "id": "21985",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-21985/",
+      "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_143178": {
+      "fonte": "pixabay",
+      "id": "143178",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-143178/",
+      "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_21492": {
+      "fonte": "pixabay",
+      "id": "21492",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-21492/",
+      "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_252256": {
+      "fonte": "pixabay",
+      "id": "252256",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-252256/",
+      "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_2337": {
+      "fonte": "pixabay",
+      "id": "2337",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-2337/",
+      "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_127761": {
+      "fonte": "pixabay",
+      "id": "127761",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-127761/",
+      "usado_em": "2026-12-21T15:07:22.708012"
     }
   },
   "roteiros_usados": [
