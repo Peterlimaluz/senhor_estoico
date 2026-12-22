@@ -445,6 +445,29 @@
         "pixabay_127761"
       ],
       "atualizado_em": "2026-12-21T15:07:22.710114"
+    },
+    "shorts_20261221_220623": {
+      "formato": "shorts",
+      "titulo": "O Exercício Not確かo Que Marco Aurélio Usava Para Dormir Em Paz",
+      "status": "postado",
+      "youtube_id": "_d_90lN2PCo",
+      "url_youtube": "https://youtu.be/_d_90lN2PCo",
+      "clipes_ids": [
+        "pixabay_35871",
+        "pixabay_148212",
+        "pixabay_47052",
+        "pixabay_46347",
+        "pixabay_173363",
+        "pixabay_200657",
+        "pixabay_74232",
+        "pixabay_128121",
+        "pixabay_65551",
+        "pixabay_93269",
+        "pixabay_143431",
+        "pixabay_15629",
+        "pixabay_291400"
+      ],
+      "atualizado_em": "2026-12-21T22:08:02.350778"
     }
   },
   "clipes_usados": {
@@ -2309,6 +2332,97 @@
       "query": "ancient stone architecture dark",
       "pagina_origem": "https://pixabay.com/videos/id-127761/",
       "usado_em": "2026-12-21T15:07:22.708012"
+    },
+    "pixabay_35871": {
+      "fonte": "pixabay",
+      "id": "35871",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-35871/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_148212": {
+      "fonte": "pixabay",
+      "id": "148212",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-148212/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_47052": {
+      "fonte": "pixabay",
+      "id": "47052",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-47052/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_46347": {
+      "fonte": "pixabay",
+      "id": "46347",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-46347/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_173363": {
+      "fonte": "pixabay",
+      "id": "173363",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-173363/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_200657": {
+      "fonte": "pixabay",
+      "id": "200657",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-200657/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_74232": {
+      "fonte": "pixabay",
+      "id": "74232",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-74232/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_128121": {
+      "fonte": "pixabay",
+      "id": "128121",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-128121/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_65551": {
+      "fonte": "pixabay",
+      "id": "65551",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-65551/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_93269": {
+      "fonte": "pixabay",
+      "id": "93269",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-93269/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_143431": {
+      "fonte": "pixabay",
+      "id": "143431",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-143431/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_15629": {
+      "fonte": "pixabay",
+      "id": "15629",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-15629/",
+      "usado_em": "2026-12-21T22:08:02.347457"
+    },
+    "pixabay_291400": {
+      "fonte": "pixabay",
+      "id": "291400",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-291400/",
+      "usado_em": "2026-12-21T22:08:02.347457"
     }
   },
   "roteiros_usados": [
