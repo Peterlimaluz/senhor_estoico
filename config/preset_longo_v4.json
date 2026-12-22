@@ -1,0 +1,17 @@
+{
+  "selo": "SENHOR ESTOICO",
+  "cor_destaque": "#D4AF37",
+  "cor_badge": "#1F1F1F",
+  "voz": "pt-BR-AntonioNeural",
+  "rate_base": "-11%",
+  "pitch_base": "-5Hz",
+  "estilo_narrativo": "Ensaio filosófico incisivo e viril (Marco Aurélio, Sêneca, Epicteto): episódios históricos reais da Roma Antiga aplicados ao autocontrole e disciplina moderna.",
+  "termos_bloqueados_visuais": [
+    "skateboard",
+    "alarm clock",
+    "neon",
+    "office laptop"
+  ],
+  "canal_chave": "senhor_estoico",
+  "usar_serif_capa": true
+}
