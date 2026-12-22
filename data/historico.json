@@ -522,6 +522,26 @@
         "pixabay_425"
       ],
       "atualizado_em": "2026-12-22T10:13:58.849178"
+    },
+    "shorts_20261222_150615": {
+      "formato": "shorts",
+      "titulo": "Sêneca Sobre a Ilusão de Ter Tempo Infinito Para Viver",
+      "status": "postado",
+      "youtube_id": "xQ2NpdSq8Dg",
+      "url_youtube": "https://youtu.be/xQ2NpdSq8Dg",
+      "clipes_ids": [
+        "pixabay_127468",
+        "pixabay_229685",
+        "pixabay_173330",
+        "pixabay_84618",
+        "pixabay_218910",
+        "pixabay_173348",
+        "pixabay_180579",
+        "pixabay_144045",
+        "pixabay_128273",
+        "pixabay_355559"
+      ],
+      "atualizado_em": "2026-12-22T15:07:34.942949"
     }
   },
   "clipes_usados": {
@@ -2785,6 +2805,76 @@
       "query": "man suit walking city night rain",
       "pagina_origem": "https://pixabay.com/videos/id-425/",
       "usado_em": "2026-12-22T10:13:58.844667"
+    },
+    "pixabay_127468": {
+      "fonte": "pixabay",
+      "id": "127468",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-127468/",
+      "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_229685": {
+      "fonte": "pixabay",
+      "id": "229685",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-229685/",
+      "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_173330": {
+      "fonte": "pixabay",
+      "id": "173330",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-173330/",
+      "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_84618": {
+      "fonte": "pixabay",
+      "id": "84618",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-84618/",
+      "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_218910": {
+      "fonte": "pixabay",
+      "id": "218910",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-218910/",
+      "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_173348": {
+      "fonte": "pixabay",
+      "id": "173348",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-173348/",
+      "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_180579": {
+      "fonte": "pixabay",
+      "id": "180579",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-180579/",
+      "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_144045": {
+      "fonte": "pixabay",
+      "id": "144045",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-144045/",
+      "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_128273": {
+      "fonte": "pixabay",
+      "id": "128273",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-128273/",
+      "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_355559": {
+      "fonte": "pixabay",
+      "id": "355559",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-355559/",
+      "usado_em": "2026-12-22T15:07:34.939816"
     }
   },
   "roteiros_usados": [
