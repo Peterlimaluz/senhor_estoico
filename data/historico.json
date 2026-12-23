@@ -542,6 +542,27 @@
         "pixabay_355559"
       ],
       "atualizado_em": "2026-12-22T15:07:34.942949"
+    },
+    "shorts_20261222_220613": {
+      "formato": "shorts",
+      "titulo": "Sêneca Explicou Por Que Suas Emoções Te Escravizam",
+      "status": "postado",
+      "youtube_id": "xEeMCOrDTPo",
+      "url_youtube": "https://youtu.be/xEeMCOrDTPo",
+      "clipes_ids": [
+        "pixabay_223788",
+        "pixabay_3899",
+        "pixabay_2150",
+        "pixabay_282995",
+        "pixabay_32630",
+        "pixabay_168313",
+        "pixabay_2344",
+        "pixabay_17902",
+        "pixabay_4848",
+        "pixabay_7954",
+        "pixabay_220131"
+      ],
+      "atualizado_em": "2026-12-22T22:07:16.840923"
     }
   },
   "clipes_usados": {
@@ -2875,6 +2896,83 @@
       "query": "ancient stone architecture dark",
       "pagina_origem": "https://pixabay.com/videos/id-355559/",
       "usado_em": "2026-12-22T15:07:34.939816"
+    },
+    "pixabay_223788": {
+      "fonte": "pixabay",
+      "id": "223788",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-223788/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_3899": {
+      "fonte": "pixabay",
+      "id": "3899",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-3899/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_2150": {
+      "fonte": "pixabay",
+      "id": "2150",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-2150/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_282995": {
+      "fonte": "pixabay",
+      "id": "282995",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-282995/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_32630": {
+      "fonte": "pixabay",
+      "id": "32630",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-32630/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_168313": {
+      "fonte": "pixabay",
+      "id": "168313",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-168313/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_2344": {
+      "fonte": "pixabay",
+      "id": "2344",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-2344/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_17902": {
+      "fonte": "pixabay",
+      "id": "17902",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-17902/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_4848": {
+      "fonte": "pixabay",
+      "id": "4848",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-4848/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_7954": {
+      "fonte": "pixabay",
+      "id": "7954",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-7954/",
+      "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_220131": {
+      "fonte": "pixabay",
+      "id": "220131",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-220131/",
+      "usado_em": "2026-12-22T22:07:16.838228"
     }
   },
   "roteiros_usados": [
