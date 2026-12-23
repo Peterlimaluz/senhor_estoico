@@ -563,6 +563,43 @@
         "pixabay_220131"
       ],
       "atualizado_em": "2026-12-22T22:07:16.840923"
+    },
+    "longo_20261223_100621": {
+      "formato": "longo",
+      "titulo": "Epicteto Sobre O Perigo Real De Viver No Automático",
+      "status": "postado",
+      "youtube_id": "A_iFEUs8XBk",
+      "url_youtube": "https://youtu.be/A_iFEUs8XBk",
+      "clipes_ids": [
+        "pixabay_85427",
+        "pixabay_92985",
+        "pixabay_341898",
+        "pixabay_219864",
+        "pixabay_122229",
+        "pixabay_50844",
+        "pixabay_11722",
+        "pixabay_11284",
+        "pixabay_111281",
+        "pixabay_224934",
+        "pixabay_192687",
+        "pixabay_140806",
+        "pixabay_122232",
+        "pixabay_21092",
+        "pixabay_255864",
+        "pixabay_6455",
+        "pixabay_2338",
+        "pixabay_3627",
+        "pixabay_140809",
+        "pixabay_192568",
+        "pixabay_18224",
+        "pixabay_426",
+        "pixabay_223820",
+        "pixabay_85431",
+        "pixabay_5624",
+        "pixabay_15810",
+        "pixabay_140805"
+      ],
+      "atualizado_em": "2026-12-23T10:10:05.698190"
     }
   },
   "clipes_usados": {
@@ -2973,6 +3010,195 @@
       "query": "rain window night dark",
       "pagina_origem": "https://pixabay.com/videos/id-220131/",
       "usado_em": "2026-12-22T22:07:16.838228"
+    },
+    "pixabay_85427": {
+      "fonte": "pixabay",
+      "id": "85427",
+      "query": "man training gym dark moody",
+      "pagina_origem": "https://pixabay.com/videos/id-85427/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_92985": {
+      "fonte": "pixabay",
+      "id": "92985",
+      "query": "chess pieces dark shadow dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-92985/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_341898": {
+      "fonte": "pixabay",
+      "id": "341898",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-341898/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_219864": {
+      "fonte": "pixabay",
+      "id": "219864",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-219864/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_122229": {
+      "fonte": "pixabay",
+      "id": "122229",
+      "query": "old library antique books dark",
+      "pagina_origem": "https://pixabay.com/videos/id-122229/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_50844": {
+      "fonte": "pixabay",
+      "id": "50844",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-50844/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_11722": {
+      "fonte": "pixabay",
+      "id": "11722",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-11722/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_11284": {
+      "fonte": "pixabay",
+      "id": "11284",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-11284/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_111281": {
+      "fonte": "pixabay",
+      "id": "111281",
+      "query": "old library antique books dark",
+      "pagina_origem": "https://pixabay.com/videos/id-111281/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_224934": {
+      "fonte": "pixabay",
+      "id": "224934",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-224934/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_192687": {
+      "fonte": "pixabay",
+      "id": "192687",
+      "query": "rain window night dark city",
+      "pagina_origem": "https://pixabay.com/videos/id-192687/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_140806": {
+      "fonte": "pixabay",
+      "id": "140806",
+      "query": "old library antique books dark",
+      "pagina_origem": "https://pixabay.com/videos/id-140806/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_122232": {
+      "fonte": "pixabay",
+      "id": "122232",
+      "query": "old library antique books dark",
+      "pagina_origem": "https://pixabay.com/videos/id-122232/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_21092": {
+      "fonte": "pixabay",
+      "id": "21092",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-21092/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_255864": {
+      "fonte": "pixabay",
+      "id": "255864",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-255864/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_6455": {
+      "fonte": "pixabay",
+      "id": "6455",
+      "query": "rain window night dark city",
+      "pagina_origem": "https://pixabay.com/videos/id-6455/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_2338": {
+      "fonte": "pixabay",
+      "id": "2338",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-2338/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_3627": {
+      "fonte": "pixabay",
+      "id": "3627",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-3627/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_140809": {
+      "fonte": "pixabay",
+      "id": "140809",
+      "query": "old library antique books dark",
+      "pagina_origem": "https://pixabay.com/videos/id-140809/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_192568": {
+      "fonte": "pixabay",
+      "id": "192568",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-192568/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_18224": {
+      "fonte": "pixabay",
+      "id": "18224",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-18224/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_426": {
+      "fonte": "pixabay",
+      "id": "426",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-426/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_223820": {
+      "fonte": "pixabay",
+      "id": "223820",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-223820/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_85431": {
+      "fonte": "pixabay",
+      "id": "85431",
+      "query": "man training gym dark moody",
+      "pagina_origem": "https://pixabay.com/videos/id-85431/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_5624": {
+      "fonte": "pixabay",
+      "id": "5624",
+      "query": "rain window night dark city",
+      "pagina_origem": "https://pixabay.com/videos/id-5624/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_15810": {
+      "fonte": "pixabay",
+      "id": "15810",
+      "query": "rain window night dark city",
+      "pagina_origem": "https://pixabay.com/videos/id-15810/",
+      "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_140805": {
+      "fonte": "pixabay",
+      "id": "140805",
+      "query": "old library antique books dark",
+      "pagina_origem": "https://pixabay.com/videos/id-140805/",
+      "usado_em": "2026-12-23T10:10:05.694611"
     }
   },
   "roteiros_usados": [
