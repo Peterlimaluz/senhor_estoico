@@ -600,6 +600,26 @@
         "pixabay_140805"
       ],
       "atualizado_em": "2026-12-23T10:10:05.698190"
+    },
+    "shorts_20261223_152052": {
+      "formato": "shorts",
+      "titulo": "A Regra de Sêneca Para Proteger Seu Tempo e Foco",
+      "status": "postado",
+      "youtube_id": "QGpxVJQA5Sc",
+      "url_youtube": "https://youtu.be/QGpxVJQA5Sc",
+      "clipes_ids": [
+        "pixabay_372997",
+        "pixabay_28412",
+        "pixabay_145494",
+        "pixabay_125071",
+        "pixabay_172590",
+        "pixabay_21723",
+        "pixabay_211497",
+        "pixabay_32386",
+        "pixabay_52769",
+        "pixabay_281603"
+      ],
+      "atualizado_em": "2026-12-23T15:21:36.670679"
     }
   },
   "clipes_usados": {
@@ -3199,6 +3219,76 @@
       "query": "old library antique books dark",
       "pagina_origem": "https://pixabay.com/videos/id-140805/",
       "usado_em": "2026-12-23T10:10:05.694611"
+    },
+    "pixabay_372997": {
+      "fonte": "pixabay",
+      "id": "372997",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-372997/",
+      "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_28412": {
+      "fonte": "pixabay",
+      "id": "28412",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-28412/",
+      "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_145494": {
+      "fonte": "pixabay",
+      "id": "145494",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-145494/",
+      "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_125071": {
+      "fonte": "pixabay",
+      "id": "125071",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-125071/",
+      "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_172590": {
+      "fonte": "pixabay",
+      "id": "172590",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-172590/",
+      "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_21723": {
+      "fonte": "pixabay",
+      "id": "21723",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-21723/",
+      "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_211497": {
+      "fonte": "pixabay",
+      "id": "211497",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-211497/",
+      "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_32386": {
+      "fonte": "pixabay",
+      "id": "32386",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-32386/",
+      "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_52769": {
+      "fonte": "pixabay",
+      "id": "52769",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-52769/",
+      "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_281603": {
+      "fonte": "pixabay",
+      "id": "281603",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-281603/",
+      "usado_em": "2026-12-23T15:21:36.668437"
     }
   },
   "roteiros_usados": [
