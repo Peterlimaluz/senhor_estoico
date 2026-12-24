@@ -680,6 +680,26 @@
         "pixabay_135320"
       ],
       "atualizado_em": "2026-12-24T10:10:43.646813"
+    },
+    "shorts_20261224_150611": {
+      "formato": "shorts",
+      "titulo": "Marco Aurelio: O Metodo Para Decisoes Dificeis Sem Hesitar",
+      "status": "postado",
+      "youtube_id": "LPdm_mNTAr4",
+      "url_youtube": "https://youtu.be/LPdm_mNTAr4",
+      "clipes_ids": [
+        "pixabay_132766",
+        "pixabay_163160",
+        "pixabay_44703",
+        "pixabay_8291",
+        "pixabay_23258",
+        "pixabay_43459",
+        "pixabay_135157",
+        "pixabay_175213",
+        "pixabay_90998",
+        "pixabay_164014"
+      ],
+      "atualizado_em": "2026-12-24T15:07:01.214547"
     }
   },
   "clipes_usados": {
@@ -3629,6 +3649,76 @@
       "query": "man suit walking city night rain",
       "pagina_origem": "https://pixabay.com/videos/id-135320/",
       "usado_em": "2026-12-24T10:10:43.643695"
+    },
+    "pixabay_132766": {
+      "fonte": "pixabay",
+      "id": "132766",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-132766/",
+      "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_163160": {
+      "fonte": "pixabay",
+      "id": "163160",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-163160/",
+      "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_44703": {
+      "fonte": "pixabay",
+      "id": "44703",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-44703/",
+      "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_8291": {
+      "fonte": "pixabay",
+      "id": "8291",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-8291/",
+      "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_23258": {
+      "fonte": "pixabay",
+      "id": "23258",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-23258/",
+      "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_43459": {
+      "fonte": "pixabay",
+      "id": "43459",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-43459/",
+      "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_135157": {
+      "fonte": "pixabay",
+      "id": "135157",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-135157/",
+      "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_175213": {
+      "fonte": "pixabay",
+      "id": "175213",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-175213/",
+      "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_90998": {
+      "fonte": "pixabay",
+      "id": "90998",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-90998/",
+      "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_164014": {
+      "fonte": "pixabay",
+      "id": "164014",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-164014/",
+      "usado_em": "2026-12-24T15:07:01.211571"
     }
   },
   "roteiros_usados": [
