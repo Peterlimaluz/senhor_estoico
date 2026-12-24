@@ -620,6 +620,26 @@
         "pixabay_281603"
       ],
       "atualizado_em": "2026-12-23T15:21:36.670679"
+    },
+    "shorts_20261223_220613": {
+      "formato": "shorts",
+      "titulo": "O Custo Oculto de Reagir a Cada Provocação Que Você Recebe",
+      "status": "postado",
+      "youtube_id": "sFptNWRWct8",
+      "url_youtube": "https://youtu.be/sFptNWRWct8",
+      "clipes_ids": [
+        "pixabay_267960",
+        "pixabay_85428",
+        "pixabay_220133",
+        "pixabay_264518",
+        "pixabay_217105",
+        "pixabay_188079",
+        "pixabay_132059",
+        "pixabay_211721",
+        "pixabay_216809",
+        "pixabay_7215"
+      ],
+      "atualizado_em": "2026-12-23T22:07:19.690557"
     }
   },
   "clipes_usados": {
@@ -3289,6 +3309,76 @@
       "query": "ancient stone architecture dark",
       "pagina_origem": "https://pixabay.com/videos/id-281603/",
       "usado_em": "2026-12-23T15:21:36.668437"
+    },
+    "pixabay_267960": {
+      "fonte": "pixabay",
+      "id": "267960",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-267960/",
+      "usado_em": "2026-12-23T22:07:19.686986"
+    },
+    "pixabay_85428": {
+      "fonte": "pixabay",
+      "id": "85428",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-85428/",
+      "usado_em": "2026-12-23T22:07:19.686986"
+    },
+    "pixabay_220133": {
+      "fonte": "pixabay",
+      "id": "220133",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-220133/",
+      "usado_em": "2026-12-23T22:07:19.686986"
+    },
+    "pixabay_264518": {
+      "fonte": "pixabay",
+      "id": "264518",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-264518/",
+      "usado_em": "2026-12-23T22:07:19.686986"
+    },
+    "pixabay_217105": {
+      "fonte": "pixabay",
+      "id": "217105",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-217105/",
+      "usado_em": "2026-12-23T22:07:19.686986"
+    },
+    "pixabay_188079": {
+      "fonte": "pixabay",
+      "id": "188079",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-188079/",
+      "usado_em": "2026-12-23T22:07:19.686986"
+    },
+    "pixabay_132059": {
+      "fonte": "pixabay",
+      "id": "132059",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-132059/",
+      "usado_em": "2026-12-23T22:07:19.686986"
+    },
+    "pixabay_211721": {
+      "fonte": "pixabay",
+      "id": "211721",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-211721/",
+      "usado_em": "2026-12-23T22:07:19.686986"
+    },
+    "pixabay_216809": {
+      "fonte": "pixabay",
+      "id": "216809",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-216809/",
+      "usado_em": "2026-12-23T22:07:19.686986"
+    },
+    "pixabay_7215": {
+      "fonte": "pixabay",
+      "id": "7215",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-7215/",
+      "usado_em": "2026-12-23T22:07:19.686986"
     }
   },
   "roteiros_usados": [
