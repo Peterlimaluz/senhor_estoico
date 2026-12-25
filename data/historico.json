@@ -755,6 +755,27 @@
         "pixabay_230528"
       ],
       "atualizado_em": "2026-12-25T10:09:08.201675"
+    },
+    "shorts_20261225_150558": {
+      "formato": "shorts",
+      "titulo": "Sêneca Explicou Por Que Sua Mente Nunca Descansa",
+      "status": "postado",
+      "youtube_id": "TCKu39HsWiU",
+      "url_youtube": "https://youtu.be/TCKu39HsWiU",
+      "clipes_ids": [
+        "pixabay_242060",
+        "pixabay_132804",
+        "pixabay_125256",
+        "pixabay_3019",
+        "pixabay_1431",
+        "pixabay_12127",
+        "pixabay_148202",
+        "pixabay_17399",
+        "pixabay_23804",
+        "pixabay_47053",
+        "pixabay_231544"
+      ],
+      "atualizado_em": "2026-12-25T15:07:01.471512"
     }
   },
   "clipes_usados": {
@@ -4019,6 +4040,83 @@
       "query": "ancient greek columns dark dramatic",
       "pagina_origem": "https://pixabay.com/videos/id-230528/",
       "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_242060": {
+      "fonte": "pixabay",
+      "id": "242060",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-242060/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_132804": {
+      "fonte": "pixabay",
+      "id": "132804",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-132804/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_125256": {
+      "fonte": "pixabay",
+      "id": "125256",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-125256/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_3019": {
+      "fonte": "pixabay",
+      "id": "3019",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-3019/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_1431": {
+      "fonte": "pixabay",
+      "id": "1431",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-1431/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_12127": {
+      "fonte": "pixabay",
+      "id": "12127",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-12127/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_148202": {
+      "fonte": "pixabay",
+      "id": "148202",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-148202/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_17399": {
+      "fonte": "pixabay",
+      "id": "17399",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-17399/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_23804": {
+      "fonte": "pixabay",
+      "id": "23804",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-23804/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_47053": {
+      "fonte": "pixabay",
+      "id": "47053",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-47053/",
+      "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_231544": {
+      "fonte": "pixabay",
+      "id": "231544",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-231544/",
+      "usado_em": "2026-12-25T15:07:01.467670"
     }
   },
   "roteiros_usados": [
