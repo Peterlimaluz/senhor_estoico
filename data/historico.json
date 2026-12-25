@@ -700,6 +700,26 @@
         "pixabay_164014"
       ],
       "atualizado_em": "2026-12-24T15:07:01.214547"
+    },
+    "shorts_20261224_220600": {
+      "formato": "shorts",
+      "titulo": "Sêneca e o Erro de Quem Espera a Condição Ideal Para Vencer",
+      "status": "postado",
+      "youtube_id": "QzmAZYYOQtU",
+      "url_youtube": "https://youtu.be/QzmAZYYOQtU",
+      "clipes_ids": [
+        "pixabay_123824",
+        "pixabay_107243",
+        "pixabay_3713",
+        "pixabay_135138",
+        "pixabay_4926",
+        "pixabay_71431",
+        "pixabay_25031",
+        "pixabay_7955",
+        "pixabay_2849",
+        "pixabay_24388"
+      ],
+      "atualizado_em": "2026-12-24T22:06:46.273075"
     }
   },
   "clipes_usados": {
@@ -3719,6 +3739,76 @@
       "query": "ancient stone architecture dark",
       "pagina_origem": "https://pixabay.com/videos/id-164014/",
       "usado_em": "2026-12-24T15:07:01.211571"
+    },
+    "pixabay_123824": {
+      "fonte": "pixabay",
+      "id": "123824",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-123824/",
+      "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_107243": {
+      "fonte": "pixabay",
+      "id": "107243",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-107243/",
+      "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_3713": {
+      "fonte": "pixabay",
+      "id": "3713",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-3713/",
+      "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_135138": {
+      "fonte": "pixabay",
+      "id": "135138",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-135138/",
+      "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_4926": {
+      "fonte": "pixabay",
+      "id": "4926",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-4926/",
+      "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_71431": {
+      "fonte": "pixabay",
+      "id": "71431",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-71431/",
+      "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_25031": {
+      "fonte": "pixabay",
+      "id": "25031",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-25031/",
+      "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_7955": {
+      "fonte": "pixabay",
+      "id": "7955",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-7955/",
+      "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_2849": {
+      "fonte": "pixabay",
+      "id": "2849",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-2849/",
+      "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_24388": {
+      "fonte": "pixabay",
+      "id": "24388",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-24388/",
+      "usado_em": "2026-12-24T22:06:46.269693"
     }
   },
   "roteiros_usados": [
