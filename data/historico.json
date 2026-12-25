@@ -720,6 +720,41 @@
         "pixabay_24388"
       ],
       "atualizado_em": "2026-12-24T22:06:46.273075"
+    },
+    "longo_20261225_100631": {
+      "formato": "longo",
+      "titulo": "Epicteto e a Arte de Ser Indiferente a Julgamentos",
+      "status": "postado",
+      "youtube_id": "hVXbPH8hJsk",
+      "url_youtube": "https://youtu.be/hVXbPH8hJsk",
+      "clipes_ids": [
+        "pixabay_379251",
+        "pixabay_233983",
+        "pixabay_367738",
+        "pixabay_113407",
+        "pixabay_24386",
+        "pixabay_61292",
+        "pixabay_140828",
+        "pixabay_62553",
+        "pixabay_209196",
+        "pixabay_27760",
+        "pixabay_85174",
+        "pixabay_85429",
+        "pixabay_197564",
+        "pixabay_308832",
+        "pixabay_52101",
+        "pixabay_112083",
+        "pixabay_85176",
+        "pixabay_18979",
+        "pixabay_729",
+        "pixabay_26208",
+        "pixabay_124339",
+        "pixabay_177092",
+        "pixabay_88046",
+        "pixabay_21181",
+        "pixabay_230528"
+      ],
+      "atualizado_em": "2026-12-25T10:09:08.201675"
     }
   },
   "clipes_usados": {
@@ -3809,6 +3844,181 @@
       "query": "watch luxury dark macro",
       "pagina_origem": "https://pixabay.com/videos/id-24388/",
       "usado_em": "2026-12-24T22:06:46.269693"
+    },
+    "pixabay_379251": {
+      "fonte": "pixabay",
+      "id": "379251",
+      "query": "man training gym dark moody",
+      "pagina_origem": "https://pixabay.com/videos/id-379251/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_233983": {
+      "fonte": "pixabay",
+      "id": "233983",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-233983/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_367738": {
+      "fonte": "pixabay",
+      "id": "367738",
+      "query": "chess pieces dark shadow dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-367738/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_113407": {
+      "fonte": "pixabay",
+      "id": "113407",
+      "query": "old library antique books dark",
+      "pagina_origem": "https://pixabay.com/videos/id-113407/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_24386": {
+      "fonte": "pixabay",
+      "id": "24386",
+      "query": "luxury mechanical watch dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-24386/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_61292": {
+      "fonte": "pixabay",
+      "id": "61292",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-61292/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_140828": {
+      "fonte": "pixabay",
+      "id": "140828",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-140828/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_62553": {
+      "fonte": "pixabay",
+      "id": "62553",
+      "query": "chess pieces dark shadow dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-62553/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_209196": {
+      "fonte": "pixabay",
+      "id": "209196",
+      "query": "roman marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-209196/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_27760": {
+      "fonte": "pixabay",
+      "id": "27760",
+      "query": "chess pieces dark shadow dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-27760/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_85174": {
+      "fonte": "pixabay",
+      "id": "85174",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-85174/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_85429": {
+      "fonte": "pixabay",
+      "id": "85429",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-85429/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_197564": {
+      "fonte": "pixabay",
+      "id": "197564",
+      "query": "old library antique books dark",
+      "pagina_origem": "https://pixabay.com/videos/id-197564/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_308832": {
+      "fonte": "pixabay",
+      "id": "308832",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-308832/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_52101": {
+      "fonte": "pixabay",
+      "id": "52101",
+      "query": "man training gym dark moody",
+      "pagina_origem": "https://pixabay.com/videos/id-52101/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_112083": {
+      "fonte": "pixabay",
+      "id": "112083",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-112083/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_85176": {
+      "fonte": "pixabay",
+      "id": "85176",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-85176/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_18979": {
+      "fonte": "pixabay",
+      "id": "18979",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-18979/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_729": {
+      "fonte": "pixabay",
+      "id": "729",
+      "query": "man silhouette architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-729/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_26208": {
+      "fonte": "pixabay",
+      "id": "26208",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-26208/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_124339": {
+      "fonte": "pixabay",
+      "id": "124339",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-124339/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_177092": {
+      "fonte": "pixabay",
+      "id": "177092",
+      "query": "man silhouette architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-177092/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_88046": {
+      "fonte": "pixabay",
+      "id": "88046",
+      "query": "chess pieces dark shadow dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-88046/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_21181": {
+      "fonte": "pixabay",
+      "id": "21181",
+      "query": "man training gym dark moody",
+      "pagina_origem": "https://pixabay.com/videos/id-21181/",
+      "usado_em": "2026-12-25T10:09:08.198104"
+    },
+    "pixabay_230528": {
+      "fonte": "pixabay",
+      "id": "230528",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-230528/",
+      "usado_em": "2026-12-25T10:09:08.198104"
     }
   },
   "roteiros_usados": [
