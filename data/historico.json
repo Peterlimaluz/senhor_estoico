@@ -776,6 +776,26 @@
         "pixabay_231544"
       ],
       "atualizado_em": "2026-12-25T15:07:01.471512"
+    },
+    "shorts_20261225_220555": {
+      "formato": "shorts",
+      "titulo": "Epicteto e a Regra Definitiva Contra a Distração Mental",
+      "status": "postado",
+      "youtube_id": "QVhY6MCM5u8",
+      "url_youtube": "https://youtu.be/QVhY6MCM5u8",
+      "clipes_ids": [
+        "pixabay_128424",
+        "pixabay_8396",
+        "pixabay_186531",
+        "pixabay_131884",
+        "pixabay_12421",
+        "pixabay_111280",
+        "pixabay_4852",
+        "pixabay_272667",
+        "pixabay_25028",
+        "pixabay_61706"
+      ],
+      "atualizado_em": "2026-12-25T22:06:33.957409"
     }
   },
   "clipes_usados": {
@@ -4117,6 +4137,76 @@
       "query": "watch luxury dark macro",
       "pagina_origem": "https://pixabay.com/videos/id-231544/",
       "usado_em": "2026-12-25T15:07:01.467670"
+    },
+    "pixabay_128424": {
+      "fonte": "pixabay",
+      "id": "128424",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-128424/",
+      "usado_em": "2026-12-25T22:06:33.954743"
+    },
+    "pixabay_8396": {
+      "fonte": "pixabay",
+      "id": "8396",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-8396/",
+      "usado_em": "2026-12-25T22:06:33.954743"
+    },
+    "pixabay_186531": {
+      "fonte": "pixabay",
+      "id": "186531",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-186531/",
+      "usado_em": "2026-12-25T22:06:33.954743"
+    },
+    "pixabay_131884": {
+      "fonte": "pixabay",
+      "id": "131884",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-131884/",
+      "usado_em": "2026-12-25T22:06:33.954743"
+    },
+    "pixabay_12421": {
+      "fonte": "pixabay",
+      "id": "12421",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-12421/",
+      "usado_em": "2026-12-25T22:06:33.954743"
+    },
+    "pixabay_111280": {
+      "fonte": "pixabay",
+      "id": "111280",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-111280/",
+      "usado_em": "2026-12-25T22:06:33.954743"
+    },
+    "pixabay_4852": {
+      "fonte": "pixabay",
+      "id": "4852",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-4852/",
+      "usado_em": "2026-12-25T22:06:33.954743"
+    },
+    "pixabay_272667": {
+      "fonte": "pixabay",
+      "id": "272667",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-272667/",
+      "usado_em": "2026-12-25T22:06:33.954743"
+    },
+    "pixabay_25028": {
+      "fonte": "pixabay",
+      "id": "25028",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-25028/",
+      "usado_em": "2026-12-25T22:06:33.954743"
+    },
+    "pixabay_61706": {
+      "fonte": "pixabay",
+      "id": "61706",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-61706/",
+      "usado_em": "2026-12-25T22:06:33.954743"
     }
   },
   "roteiros_usados": [
