@@ -834,6 +834,26 @@
         "pixabay_42420"
       ],
       "atualizado_em": "2026-12-26T10:10:00.865517"
+    },
+    "shorts_20261226_150608": {
+      "formato": "shorts",
+      "titulo": "Sêneca Sobre a Ilusão de Esperar a Hora Certa Para Agir",
+      "status": "postado",
+      "youtube_id": "YnwFicxBot4",
+      "url_youtube": "https://youtu.be/YnwFicxBot4",
+      "clipes_ids": [
+        "pixabay_86267",
+        "pixabay_189282",
+        "pixabay_257554",
+        "pixabay_43562",
+        "pixabay_281134",
+        "pixabay_272520",
+        "pixabay_208442",
+        "pixabay_86343",
+        "pixabay_310846",
+        "pixabay_443"
+      ],
+      "atualizado_em": "2026-12-26T15:07:17.627787"
     }
   },
   "clipes_usados": {
@@ -4441,6 +4461,76 @@
       "query": "rain window night dark city",
       "pagina_origem": "https://pixabay.com/videos/id-42420/",
       "usado_em": "2026-12-26T10:10:00.861786"
+    },
+    "pixabay_86267": {
+      "fonte": "pixabay",
+      "id": "86267",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-86267/",
+      "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_189282": {
+      "fonte": "pixabay",
+      "id": "189282",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-189282/",
+      "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_257554": {
+      "fonte": "pixabay",
+      "id": "257554",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-257554/",
+      "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_43562": {
+      "fonte": "pixabay",
+      "id": "43562",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-43562/",
+      "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_281134": {
+      "fonte": "pixabay",
+      "id": "281134",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-281134/",
+      "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_272520": {
+      "fonte": "pixabay",
+      "id": "272520",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-272520/",
+      "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_208442": {
+      "fonte": "pixabay",
+      "id": "208442",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-208442/",
+      "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_86343": {
+      "fonte": "pixabay",
+      "id": "86343",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-86343/",
+      "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_310846": {
+      "fonte": "pixabay",
+      "id": "310846",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-310846/",
+      "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_443": {
+      "fonte": "pixabay",
+      "id": "443",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-443/",
+      "usado_em": "2026-12-26T15:07:17.623047"
     }
   },
   "roteiros_usados": [
