@@ -909,6 +909,26 @@
         "pixabay_218658"
       ],
       "atualizado_em": "2026-12-27T10:09:35.778144"
+    },
+    "shorts_20261227_150612": {
+      "formato": "shorts",
+      "titulo": "Sêneca e o Perigo Real de Viver No Automático",
+      "status": "postado",
+      "youtube_id": "cIGhoXtfdmY",
+      "url_youtube": "https://youtu.be/cIGhoXtfdmY",
+      "clipes_ids": [
+        "pixabay_143404",
+        "pixabay_8389",
+        "pixabay_7066",
+        "pixabay_186588",
+        "pixabay_145179",
+        "pixabay_27794",
+        "pixabay_174996",
+        "pixabay_235694",
+        "pixabay_6976",
+        "pixabay_2148"
+      ],
+      "atualizado_em": "2026-12-27T15:07:23.321717"
     }
   },
   "clipes_usados": {
@@ -4831,6 +4851,76 @@
       "query": "dark storm clouds mountains dramatic",
       "pagina_origem": "https://pixabay.com/videos/id-218658/",
       "usado_em": "2026-12-27T10:09:35.774588"
+    },
+    "pixabay_143404": {
+      "fonte": "pixabay",
+      "id": "143404",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-143404/",
+      "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_8389": {
+      "fonte": "pixabay",
+      "id": "8389",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-8389/",
+      "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_7066": {
+      "fonte": "pixabay",
+      "id": "7066",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-7066/",
+      "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_186588": {
+      "fonte": "pixabay",
+      "id": "186588",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-186588/",
+      "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_145179": {
+      "fonte": "pixabay",
+      "id": "145179",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-145179/",
+      "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_27794": {
+      "fonte": "pixabay",
+      "id": "27794",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-27794/",
+      "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_174996": {
+      "fonte": "pixabay",
+      "id": "174996",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-174996/",
+      "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_235694": {
+      "fonte": "pixabay",
+      "id": "235694",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-235694/",
+      "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_6976": {
+      "fonte": "pixabay",
+      "id": "6976",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-6976/",
+      "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_2148": {
+      "fonte": "pixabay",
+      "id": "2148",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-2148/",
+      "usado_em": "2026-12-27T15:07:23.317198"
     }
   },
   "roteiros_usados": [
