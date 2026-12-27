@@ -854,6 +854,27 @@
         "pixabay_443"
       ],
       "atualizado_em": "2026-12-26T15:07:17.627787"
+    },
+    "shorts_20261226_220611": {
+      "formato": "shorts",
+      "titulo": "Sêneca Sobre a Ilusão de Esperar o Momento Perfeito",
+      "status": "postado",
+      "youtube_id": "zEJsWh3ONGg",
+      "url_youtube": "https://youtu.be/zEJsWh3ONGg",
+      "clipes_ids": [
+        "pixabay_145478",
+        "pixabay_86746",
+        "pixabay_190485",
+        "pixabay_19258",
+        "pixabay_165063",
+        "pixabay_109413",
+        "pixabay_27088",
+        "pixabay_172682",
+        "pixabay_138193",
+        "pixabay_4101",
+        "pixabay_205637"
+      ],
+      "atualizado_em": "2026-12-26T22:07:30.292446"
     }
   },
   "clipes_usados": {
@@ -4531,6 +4552,83 @@
       "query": "ancient stone architecture dark",
       "pagina_origem": "https://pixabay.com/videos/id-443/",
       "usado_em": "2026-12-26T15:07:17.623047"
+    },
+    "pixabay_145478": {
+      "fonte": "pixabay",
+      "id": "145478",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-145478/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_86746": {
+      "fonte": "pixabay",
+      "id": "86746",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-86746/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_190485": {
+      "fonte": "pixabay",
+      "id": "190485",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-190485/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_19258": {
+      "fonte": "pixabay",
+      "id": "19258",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-19258/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_165063": {
+      "fonte": "pixabay",
+      "id": "165063",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-165063/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_109413": {
+      "fonte": "pixabay",
+      "id": "109413",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-109413/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_27088": {
+      "fonte": "pixabay",
+      "id": "27088",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-27088/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_172682": {
+      "fonte": "pixabay",
+      "id": "172682",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-172682/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_138193": {
+      "fonte": "pixabay",
+      "id": "138193",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-138193/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_4101": {
+      "fonte": "pixabay",
+      "id": "4101",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-4101/",
+      "usado_em": "2026-12-26T22:07:30.287669"
+    },
+    "pixabay_205637": {
+      "fonte": "pixabay",
+      "id": "205637",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-205637/",
+      "usado_em": "2026-12-26T22:07:30.287669"
     }
   },
   "roteiros_usados": [
