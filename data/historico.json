@@ -963,6 +963,18 @@
         "pixabay_3012"
       ],
       "atualizado_em": "2026-12-28T10:08:38.792077"
+    },
+    "shorts_20261228_150630": {
+      "formato": "shorts",
+      "titulo": "Sêneca e o Preço Real de Quem Perde Horas no Celular",
+      "status": "postado",
+      "youtube_id": "2TgE3kBkUoU",
+      "url_youtube": "https://youtu.be/2TgE3kBkUoU",
+      "clipes_ids": [
+        "pixabay_4933",
+        "pixabay_12842"
+      ],
+      "atualizado_em": "2026-12-28T15:06:48.632844"
     }
   },
   "clipes_usados": {
@@ -5053,6 +5065,20 @@
       "query": "luxury mechanical watch dark macro",
       "pagina_origem": "https://pixabay.com/videos/id-3012/",
       "usado_em": "2026-12-28T10:08:38.786905"
+    },
+    "pixabay_4933": {
+      "fonte": "pixabay",
+      "id": "4933",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-4933/",
+      "usado_em": "2026-12-28T15:06:48.629616"
+    },
+    "pixabay_12842": {
+      "fonte": "pixabay",
+      "id": "12842",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-12842/",
+      "usado_em": "2026-12-28T15:06:48.629616"
     }
   },
   "roteiros_usados": [
