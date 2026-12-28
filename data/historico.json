@@ -929,6 +929,25 @@
         "pixabay_2148"
       ],
       "atualizado_em": "2026-12-27T15:07:23.321717"
+    },
+    "shorts_20261227_220615": {
+      "formato": "shorts",
+      "titulo": "Epicteto e a Regra Prática Contra a Ansiedade Diária",
+      "status": "postado",
+      "youtube_id": "-ATOrB3ecxQ",
+      "url_youtube": "https://youtu.be/-ATOrB3ecxQ",
+      "clipes_ids": [
+        "pixabay_148197",
+        "pixabay_215095",
+        "pixabay_3698",
+        "pixabay_293082",
+        "pixabay_148203",
+        "pixabay_28544",
+        "pixabay_216929",
+        "pixabay_135159",
+        "pixabay_267470"
+      ],
+      "atualizado_em": "2026-12-27T22:07:18.676316"
     }
   },
   "clipes_usados": {
@@ -4921,6 +4940,69 @@
       "query": "chess pieces dark dramatic",
       "pagina_origem": "https://pixabay.com/videos/id-2148/",
       "usado_em": "2026-12-27T15:07:23.317198"
+    },
+    "pixabay_148197": {
+      "fonte": "pixabay",
+      "id": "148197",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-148197/",
+      "usado_em": "2026-12-27T22:07:18.671946"
+    },
+    "pixabay_215095": {
+      "fonte": "pixabay",
+      "id": "215095",
+      "query": "man silhouette city night",
+      "pagina_origem": "https://pixabay.com/videos/id-215095/",
+      "usado_em": "2026-12-27T22:07:18.671946"
+    },
+    "pixabay_3698": {
+      "fonte": "pixabay",
+      "id": "3698",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-3698/",
+      "usado_em": "2026-12-27T22:07:18.671946"
+    },
+    "pixabay_293082": {
+      "fonte": "pixabay",
+      "id": "293082",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-293082/",
+      "usado_em": "2026-12-27T22:07:18.671946"
+    },
+    "pixabay_148203": {
+      "fonte": "pixabay",
+      "id": "148203",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-148203/",
+      "usado_em": "2026-12-27T22:07:18.671946"
+    },
+    "pixabay_28544": {
+      "fonte": "pixabay",
+      "id": "28544",
+      "query": "watch luxury dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-28544/",
+      "usado_em": "2026-12-27T22:07:18.671946"
+    },
+    "pixabay_216929": {
+      "fonte": "pixabay",
+      "id": "216929",
+      "query": "chess pieces dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-216929/",
+      "usado_em": "2026-12-27T22:07:18.671946"
+    },
+    "pixabay_135159": {
+      "fonte": "pixabay",
+      "id": "135159",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-135159/",
+      "usado_em": "2026-12-27T22:07:18.671946"
+    },
+    "pixabay_267470": {
+      "fonte": "pixabay",
+      "id": "267470",
+      "query": "marble statue dark shadow",
+      "pagina_origem": "https://pixabay.com/videos/id-267470/",
+      "usado_em": "2026-12-27T22:07:18.671946"
     }
   },
   "roteiros_usados": [
