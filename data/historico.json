@@ -948,6 +948,21 @@
         "pixabay_267470"
       ],
       "atualizado_em": "2026-12-27T22:07:18.676316"
+    },
+    "longo_20261228_100650": {
+      "formato": "longo",
+      "titulo": "A Escolha Rígida Que Define Um Homem Sob pressa",
+      "status": "postado",
+      "youtube_id": "89_Lh0I4oXo",
+      "url_youtube": "https://youtu.be/89_Lh0I4oXo",
+      "clipes_ids": [
+        "pixabay_241600",
+        "pixabay_26820",
+        "pixabay_3323",
+        "pixabay_270633",
+        "pixabay_3012"
+      ],
+      "atualizado_em": "2026-12-28T10:08:38.792077"
     }
   },
   "clipes_usados": {
@@ -5003,6 +5018,41 @@
       "query": "marble statue dark shadow",
       "pagina_origem": "https://pixabay.com/videos/id-267470/",
       "usado_em": "2026-12-27T22:07:18.671946"
+    },
+    "pixabay_241600": {
+      "fonte": "pixabay",
+      "id": "241600",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-241600/",
+      "usado_em": "2026-12-28T10:08:38.786905"
+    },
+    "pixabay_26820": {
+      "fonte": "pixabay",
+      "id": "26820",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-26820/",
+      "usado_em": "2026-12-28T10:08:38.786905"
+    },
+    "pixabay_3323": {
+      "fonte": "pixabay",
+      "id": "3323",
+      "query": "luxury mechanical watch dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-3323/",
+      "usado_em": "2026-12-28T10:08:38.786905"
+    },
+    "pixabay_270633": {
+      "fonte": "pixabay",
+      "id": "270633",
+      "query": "dark storm clouds mountains dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-270633/",
+      "usado_em": "2026-12-28T10:08:38.786905"
+    },
+    "pixabay_3012": {
+      "fonte": "pixabay",
+      "id": "3012",
+      "query": "luxury mechanical watch dark macro",
+      "pagina_origem": "https://pixabay.com/videos/id-3012/",
+      "usado_em": "2026-12-28T10:08:38.786905"
     }
   },
   "roteiros_usados": [
