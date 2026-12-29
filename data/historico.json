@@ -975,6 +975,22 @@
         "pixabay_12842"
       ],
       "atualizado_em": "2026-12-28T15:06:48.632844"
+    },
+    "shorts_20261228_222624": {
+      "formato": "shorts",
+      "titulo": "O Preço Que Sêneca Cobrava de Quem Vivía Ocupado Com Nada",
+      "status": "postado",
+      "youtube_id": "TxMBcHB-8oE",
+      "url_youtube": "https://youtu.be/TxMBcHB-8oE",
+      "clipes_ids": [
+        "pixabay_32937",
+        "pixabay_7953",
+        "pixabay_141440",
+        "pixabay_145507",
+        "pixabay_120450",
+        "pixabay_57307"
+      ],
+      "atualizado_em": "2026-12-28T22:27:07.523192"
     }
   },
   "clipes_usados": {
@@ -5079,6 +5095,48 @@
       "query": "man gym workout dark",
       "pagina_origem": "https://pixabay.com/videos/id-12842/",
       "usado_em": "2026-12-28T15:06:48.629616"
+    },
+    "pixabay_32937": {
+      "fonte": "pixabay",
+      "id": "32937",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-32937/",
+      "usado_em": "2026-12-28T22:27:07.518000"
+    },
+    "pixabay_7953": {
+      "fonte": "pixabay",
+      "id": "7953",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-7953/",
+      "usado_em": "2026-12-28T22:27:07.518000"
+    },
+    "pixabay_141440": {
+      "fonte": "pixabay",
+      "id": "141440",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-141440/",
+      "usado_em": "2026-12-28T22:27:07.518000"
+    },
+    "pixabay_145507": {
+      "fonte": "pixabay",
+      "id": "145507",
+      "query": "rain window night dark",
+      "pagina_origem": "https://pixabay.com/videos/id-145507/",
+      "usado_em": "2026-12-28T22:27:07.518000"
+    },
+    "pixabay_120450": {
+      "fonte": "pixabay",
+      "id": "120450",
+      "query": "man gym workout dark",
+      "pagina_origem": "https://pixabay.com/videos/id-120450/",
+      "usado_em": "2026-12-28T22:27:07.518000"
+    },
+    "pixabay_57307": {
+      "fonte": "pixabay",
+      "id": "57307",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-57307/",
+      "usado_em": "2026-12-28T22:27:07.518000"
     }
   },
   "roteiros_usados": [
