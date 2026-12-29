@@ -991,6 +991,17 @@
         "pixabay_57307"
       ],
       "atualizado_em": "2026-12-28T22:27:07.523192"
+    },
+    "longo_20261229_100710": {
+      "formato": "longo",
+      "titulo": "Epicteto e a Arte de Ser Indiferente a Opiniões Alheias",
+      "status": "postado",
+      "youtube_id": "aLilyGT5Llw",
+      "url_youtube": "https://youtu.be/aLilyGT5Llw",
+      "clipes_ids": [
+        "pixabay_6400"
+      ],
+      "atualizado_em": "2026-12-29T10:08:12.418120"
     }
   },
   "clipes_usados": {
@@ -5137,6 +5148,13 @@
       "query": "old books candle dark",
       "pagina_origem": "https://pixabay.com/videos/id-57307/",
       "usado_em": "2026-12-28T22:27:07.518000"
+    },
+    "pixabay_6400": {
+      "fonte": "pixabay",
+      "id": "6400",
+      "query": "man suit walking city night rain",
+      "pagina_origem": "https://pixabay.com/videos/id-6400/",
+      "usado_em": "2026-12-29T10:08:12.413943"
     }
   },
   "roteiros_usados": [
