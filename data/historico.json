@@ -1027,6 +1027,18 @@
         "pixabay_136081"
       ],
       "atualizado_em": "2026-12-30T22:06:29.316346"
+    },
+    "longo_20261231_185437": {
+      "formato": "longo",
+      "titulo": "A Estratégia de Marco Aurelio Contra a Raiva Diaria",
+      "status": "postado",
+      "youtube_id": "MnZMV5UjM-0",
+      "url_youtube": "https://youtu.be/MnZMV5UjM-0",
+      "clipes_ids": [
+        "pixabay_35453",
+        "pixabay_51132"
+      ],
+      "atualizado_em": "2026-12-31T18:55:30.414375"
     }
   },
   "clipes_usados": {
@@ -5215,6 +5227,20 @@
       "query": "old books candle dark",
       "pagina_origem": "https://pixabay.com/videos/id-136081/",
       "usado_em": "2026-12-30T22:06:29.311005"
+    },
+    "pixabay_35453": {
+      "fonte": "pixabay",
+      "id": "35453",
+      "query": "old library antique books dark",
+      "pagina_origem": "https://pixabay.com/videos/id-35453/",
+      "usado_em": "2026-12-31T18:55:30.409235"
+    },
+    "pixabay_51132": {
+      "fonte": "pixabay",
+      "id": "51132",
+      "query": "ancient greek columns dark dramatic",
+      "pagina_origem": "https://pixabay.com/videos/id-51132/",
+      "usado_em": "2026-12-31T18:55:30.409235"
     }
   },
   "roteiros_usados": [
