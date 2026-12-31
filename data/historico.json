@@ -1016,6 +1016,17 @@
         "pixabay_140808"
       ],
       "atualizado_em": "2026-12-30T10:08:58.862552"
+    },
+    "shorts_20261230_220605": {
+      "formato": "shorts",
+      "titulo": "Marco Aurélio e o Poder da Solidão Produtiva",
+      "status": "postado",
+      "youtube_id": "4vJitnfjJgc",
+      "url_youtube": "https://youtu.be/4vJitnfjJgc",
+      "clipes_ids": [
+        "pixabay_136081"
+      ],
+      "atualizado_em": "2026-12-30T22:06:29.316346"
     }
   },
   "clipes_usados": {
@@ -5197,6 +5208,13 @@
       "query": "old library antique books dark",
       "pagina_origem": "https://pixabay.com/videos/id-140808/",
       "usado_em": "2026-12-30T10:08:58.855023"
+    },
+    "pixabay_136081": {
+      "fonte": "pixabay",
+      "id": "136081",
+      "query": "old books candle dark",
+      "pagina_origem": "https://pixabay.com/videos/id-136081/",
+      "usado_em": "2026-12-30T22:06:29.311005"
     }
   },
   "roteiros_usados": [
