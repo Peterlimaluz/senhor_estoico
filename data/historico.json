@@ -1039,6 +1039,17 @@
         "pixabay_51132"
       ],
       "atualizado_em": "2026-12-31T18:55:30.414375"
+    },
+    "shorts_20261231_220601": {
+      "formato": "shorts",
+      "titulo": "Marco Aurelio: O Metodo Para Isolar Sua Mente do Barulho",
+      "status": "postado",
+      "youtube_id": "0Ag0WQm5XxU",
+      "url_youtube": "https://youtu.be/0Ag0WQm5XxU",
+      "clipes_ids": [
+        "pixabay_172545"
+      ],
+      "atualizado_em": "2026-12-31T22:06:16.347822"
     }
   },
   "clipes_usados": {
@@ -5241,6 +5252,13 @@
       "query": "ancient greek columns dark dramatic",
       "pagina_origem": "https://pixabay.com/videos/id-51132/",
       "usado_em": "2026-12-31T18:55:30.409235"
+    },
+    "pixabay_172545": {
+      "fonte": "pixabay",
+      "id": "172545",
+      "query": "ancient stone architecture dark",
+      "pagina_origem": "https://pixabay.com/videos/id-172545/",
+      "usado_em": "2026-12-31T22:06:16.343545"
     }
   },
   "roteiros_usados": [
